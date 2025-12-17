@@ -1,0 +1,57 @@
+{
+  "correlation": -0.452882532191803,
+  "core_metrics_years": [
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999
+  ],
+  "innovation_metrics_years": [
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999
+  ],
+  "sliding_window_summary": {
+    "1992": {
+      "node_count": 2070,
+      "edge_count": 2858
+    },
+    "1993": {
+      "node_count": 4355,
+      "edge_count": 11373
+    },
+    "1994": {
+      "node_count": 6625,
+      "edge_count": 23425
+    },
+    "1995": {
+      "node_count": 8316,
+      "edge_count": 35074
+    },
+    "1996": {
+      "node_count": 9545,
+      "edge_count": 46044
+    },
+    "1997": {
+      "node_count": 10414,
+      "edge_count": 52719
+    },
+    "1998": {
+      "node_count": 11164,
+      "edge_count": 62409
+    },
+    "1999": {
+      "node_count": 7650,
+      "edge_count": 33304
+    }
+  }
+}
